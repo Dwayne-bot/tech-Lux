@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NextGen Computers</title>
+
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<nav>
+    <div class="logo">NextGen Computers</div>
+
+    <ul>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Powerful Gaming & Office PCs</h1>
+
+        <p>
+            Discover high-performance computers built for gaming,
+            business, school, and creative work.
+        </p>
+
+        <button onclick="scrollToProducts()">
+            Shop Now
+        </button>
+    </div>
+</section>
+
+
+<section class="products" id="products">
+
+    <h1 class="section-title">Featured Computers</h1>
+
+    <div class="product-grid">
+
+        
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="card-content">
+                <h2>Gaming Beast X9</h2>
+
+                <p>
+                    Ultra-fast gaming computer with RTX graphics,
+                    Intel i9 processor and RGB cooling.
+                </p>
+
+                <div class="price">$1,799</div>
+
+                <button class="buy-btn" onclick="buyProduct('Gaming Beast X9')">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="card-content">
+                <h2>OfficePro Elite</h2>
+
+                <p>
+                    Reliable office desktop designed for productivity
+                    and multitasking.
+                </p>
+
+                <div class="price">$899</div>
+
+                <button class="buy-btn" onclick="buyProduct('OfficePro Elite')">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517336714739-489689fd1ca8?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="card-content">
+                <h2>Creator Studio Max</h2>
+
+                <p>
+                    Built for video editing, design, and creative
+                    professionals with high-speed performance.
+                </p>
+
+                <div class="price">$250</div>
+
+                <button class="buy-btn" onclick="buyProduct('Creator Studio Max')">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="about" id="about">
+
+    <h1 class="section-title">Why Choose Us?</h1>
+
+    <p>
+        We deliver premium computers with powerful performance,
+        modern design, and reliable hardware for gamers,
+        students, and businesses.
+    </p>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+    <h1 class="section-title">Contact Us</h1>
+
+    <form id="contactForm">
+
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <textarea placeholder="Your Message"></textarea>
+
+        <button type="submit" class="submit-btn">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+
+
+<footer>
+    <p>© 2026 NextGen Computers | All Rights Reserved</p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
